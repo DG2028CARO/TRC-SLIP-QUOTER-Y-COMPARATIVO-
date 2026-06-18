@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 130" preserveAspectRatio="xMidYMid meet">
+  <!-- Garrigo Seguros — Logo oficial 2024 -->
+  <!-- Paleta: Azul #14478C  ·  Naranja #ED4D1F  ·  Gris #939598 -->
+  <style>
+    .lg-garrigo{font-family:'Montserrat','Arial Black',Arial,sans-serif;font-weight:900;font-size:48px;letter-spacing:-1.5px;fill:#14478C}
+    .lg-seguros{font-family:'Montserrat','Arial Black',Arial,sans-serif;font-weight:900;font-size:48px;letter-spacing:-1px;fill:#939598}
+    .lg-tag{font-family:'Montserrat',Arial,sans-serif;font-weight:600;font-size:8.5px;letter-spacing:4px;fill:#939598}
+    .lg-line{stroke:#ED4D1F;stroke-width:2.8}
+  </style>
+  <text class="lg-garrigo" x="2" y="50">GARRIGÓ</text>
+  <line class="lg-line" x1="4" y1="62" x2="276" y2="62"/>
+  <text class="lg-seguros" x="2" y="106">SEGUROS</text>
+  <text class="lg-tag" x="4" y="124">CORREDORES  •  CONSULTORÍA</text>
+</svg>
